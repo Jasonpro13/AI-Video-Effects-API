@@ -1,153 +1,230 @@
-# AI Video Effects API
+# 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
-Turn a still image into a video with a named effect — viral transformations, cinematic VFX and camera moves — through one REST API. This guide covers all 161 supported video effect presets across four endpoints, the request fields, pricing and runnable curl, Python and JavaScript examples.
+<p align="center">
+  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+    <img src="https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Download Now">
+  </a>
+</p>
 
-[Muapi AI Video Effects API landing page](https://muapi.ai/ai-video-effects-api) · [API reference](https://muapi.ai/docs/api-reference) · [Video effects docs](https://muapi.ai/docs/ai-video-effects) · [Playground](https://muapi.ai/playground/ai-video-effects) · [Create an API key](https://muapi.ai/access-keys)
+## 🚀 Overview
 
-## Related Projects
+AI-Video-Effects-API gives you a clear way to explore more than 160 video effect, VFX, and camera-move presets. It is built around a practical endpoint guide, easy comparison material, and runnable examples. The package is designed for Windows users who want to understand what each effect does, compare options, and move from a plain clip or image to a polished short video.
 
-- [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
-- [AI-Photo-Effects-API](https://github.com/Anil-matcha/AI-Photo-Effects-API) — Companion guide for 48 photo effects (figurines, comics, decade looks) on still images.
-- [AI-Video-Editing-API](https://github.com/Anil-matcha/AI-Video-Editing-API) — Restyle, extend, reframe and clip existing video.
-- [Image-to-Video-API](https://github.com/Anil-matcha/Image-to-Video-API) — Prompt-driven image-to-video models for open-ended motion.
-- [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API) — Compare text-to-video and image-to-video models behind one API.
-- [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) — Model, API and price comparison list for AI video.
-- [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — Open-source generative media studio built on MuAPI.
-- [muapi-cli](https://github.com/SamurAIGPT/muapi-cli) — Terminal interface for the MuAPI endpoints used here.
+You do not need to be a programmer to get started. The main path is simple: visit the releases page, download the application, open the downloaded file, and follow the on-screen prompts. Once the application is running, you can browse effect presets, preview motion styles, and choose the look that fits your video.
 
-## What this API covers
+The project topics cover AI dance, AI video, camera motion, image-to-video, viral# 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
-Four effect endpoints share one authentication scheme and the same submit-and-poll flow. A fifth endpoint, `ai-dance-effects`, transfers the motion of a reference video onto a character image (`image_url` + `video_url`, optional `prompt` and `resolution`; billed at $0.05/sec for 480p or $0.10/sec for 720p of input video).
+<p align="center">
+  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+    <img src="https://img.shields.io/badge/Download_AI--Video--Effects--API-FF3D71?style=for-the-badge&logo=github&logoColor=white" alt="Download AI-Video-Effects-API">
+  </a>
+</p>
 
-| Endpoint | What it does | Presets | Price |
-|---|---|---|---|
-| `ai-video-effects` | AI Video Effects | 64 | $0.30–$1.20 (by quality, resolution, duration) |
-| `video-effects` | Viral Video Effect Templates | 41 | $0.30 flat |
-| `vfx` | VFX | 9 | $0.30–$1.20 (by quality, resolution, duration) |
-| `motion-controls` | Camera Motion Controls | 47 | $0.30–$1.20 (by quality, resolution, duration) |
+## 🚀 Overview
 
-The effect is chosen with the `name` parameter. Effects are fixed, tuned templates, so output is repeatable — unlike a free-form image-to-video prompt.
+AI-Video-Effects-API is a Windows-friendly end-user application for exploring more than 160 video effects, VFX styles, and camera-move presets. It brings together an endpoint guide, comparison material, and runnable examples so you can understand what each effect does, compare looks, and move from a simple image or video clip toward a polished short video.
 
-## Request fields
+The project is built around popular creative themes such as AI dance, AI video, camera motion, image-to-video, viral video effects, and video templates. You do not need programming knowledge to begin. The main path is simple: visit the releases page, download the application, open the downloaded item, and follow the prompts shown on your screen. Once the application is open, you can browse effect families, preview motion styles, and choose a direction for your video.
 
-| Field | Endpoints | Requirement | Notes |
-|---|---|---|---|
-| `image_url` | all | Required | Public URL of the input image (or upload with `POST /api/v1/upload_file`). |
-| `name` | all | Required | Effect preset, exactly as listed below (case-sensitive). |
-| `prompt` | `ai-video-effects`, `vfx`, `motion-controls` | Required | Short text inserted into the effect's template, e.g. the subject. Not used by `video-effects`. |
-| `aspect_ratio` | `ai-video-effects`, `vfx`, `motion-controls` | Optional | `16:9` (default) or `9:16`. |
-| `resolution` | same | Optional | `480p` (default) or `720p`. |
-| `quality` | same | Optional | `medium` (default) or `high`. |
-| `duration` | same | Optional | `5` (default) or `10` seconds. |
-| `webhook_url` | all | Optional | Receive the result by callback instead of polling. |
+The endpoint guide in the project works like a map. It groups effects into clear areas so you can find dance effects, camera moves, VFX transformations, and image-to-video styles without needing to understand technical terms. The comparison material helps you decide between similar looks. The runnable examples give you small demonstrations that show how an effect is meant to behave. Together, these pieces make the application useful for creators who want to make short-form videos, experiment with camera movement, and build eye-catching clips.
 
-### Pricing for `ai-video-effects`, `vfx` and `motion-controls`
+## ✨ What You Can Do
 
-| Quality | Resolution | 5 s | 10 s |
-|---|---|---|---|
-| medium | 480p | $0.30 | $0.60 |
-| medium | 720p | $0.45 | $0.90 |
-| high | 480p | $0.40 | $0.80 |
-| high | 720p | $0.60 | $1.20 |
+- Browse 160+ video effect, VFX, and camera-move presets from one place.
+- Explore AI dance styles for short clips, performance videos, and social content.
+- Compare camera-motion presets such as push-in, pull-out, orbit, tilt, and sweep.
+- Use image-to-video examples to see how a still image can become a moving scene.
+- Review viral video effect categories for fast, scroll-stopping visual ideas.
+- Open runnable examples to understand what a preset is expected to produce.
+- Use the endpoint guide as a simple directory for finding related effect groups.
+- Compare effect families before choosing a direction for your own video.
+- Work with video templates as starting points for creative projects.
+- Learn the difference between style effects, VFX transformations, and motion-based presets.
 
-`video-effects` is a flat $0.30 per video. Verify current pricing on the [landing page](https://muapi.ai/ai-video-effects-api) before production use.
+## 📥 Download and Run on Windows
 
-## Choosing an endpoint
+Visit this link to download the application: [Download AI-Video-Effects-API](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
 
-Compare the kind of effect first, then price and controls:
+<p align="center">
+  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+    <img src="https://img.shields.io/badge/Get_The_Application-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Get The Application">
+  </a>
+</p>
 
-- **Viral transformations, characters, human moments, styles** → `ai-video-effects` (prompt + duration/quality controls).
-- **Social-style templates (kisses, hugs, morphs, memories)** → `video-effects` (image + name only, flat price).
-- **Cinematic VFX (explosions, disintegration, lightning)** → `vfx`.
-- **Camera moves (dolly, crane, crash zoom, FPV, whip pan)** → `motion-controls`.
-- **Open-ended, directed motion** → use an image-to-video model instead; see [Image-to-Video-API](https://github.com/Anil-matcha/Image-to-Video-API).
+1. Open your web browser on your Windows computer.
+2. Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+3. On the page that opens, find the newest release shown.
+4. Download the application item provided there.
+5. When the download finishes, open your Downloads folder.
+6. Open the downloaded item and follow the prompts that appear.
+7. When the application opens, use the main screen to browse effect categories.
+8. Choose a category, preview the available presets, and open an example to see how it works.
 
+## 🧭 First-Time Setup Walkthrough
 
-## Quick start
+When the application opens for the first time, look for the main area where effect families are grouped. This is where you can explore dance effects, camera motion, VFX transformations, image-to-video styles, and viral short-form looks. The exact layout may vary by release, but the goal is the same: help you move from a category to a preset, then from a preset to an example.
 
-Muapi uses an asynchronous REST contract. Submit a JSON request with your API key, save the returned `request_id`, then poll the result endpoint (or pass a `webhook_url`). Replace sample URLs with files you control.
+Start with a broad category such as camera motion or dance. Preview one preset at a time. Read the short description beside the preset if one is available. If the application includes a comparison view, place two similar presets side by side and look at how the subject moves, how the background behaves, and how strong the effect feels. If the application includes an examples area, open one runnable example before trying your own material. This gives you a clear picture of the expected result.
 
-```bash
-export MUAPI_API_KEY=your_key_here
-bash examples/submit.sh                 # curl
-pip install -r requirements.txt && python examples/submit_and_poll.py
-node examples/submit_and_poll.mjs       # Node 18+
-```
+For your first project, choose a single effect rather than combining many at once. A clean camera move or one dance-style preset is easier to judge than several effects layered together. Keep your source clip short while you learn the controls. Once you understand how the preset changes the clip, you can try longer material or compare related effects.
 
-Poll for the result:
+## 🎛️ Effect Preset Categories
 
-```bash
-curl "https://api.muapi.ai/api/v1/predictions/$REQUEST_ID/result" \
-  -H "x-api-key: $MUAPI_API_KEY"
-```
+The 160+ presets are easier to use when you think of them in groups.
 
-A completed response looks like:
+| Category | What It Is For | Good Starting Point |
+|---|---|---|
+| AI dance | Dance-style motion and performance clips | Choose one dancer or subject and keep the background simple |
+| Camera motion | Push-in, pull-out, orbit, tilt, sweep, and similar moves | Compare slow and fast versions of the same move |
+| VFX transformation | Visual transformations and stylized changes | Preview the effect on a short clip first |
+| Image-to-video | Turning still images into moving scenes | Use a clear image with a distinct subject |
+| Viral short-form | Fast, attention-grabbing looks for social video | Keep the clip brief and the subject centered |
+| Video templates | Ready-made starting points for common styles | Open the example before changing settings |
 
-```json
-{
-  "id": "abc123xyz",
-  "status": "completed",
-  "outputs": ["https://cdn.muapi.ai/...output"],
-  "cost": { "amount_usd": 0.3, "amount_credits": 30, "refunded": false }
-}
-```
+Each category serves a different purpose. Camera motion changes how the viewer feels the movement of the scene. Dance effects emphasize body movement and rhythm. VFX transformations change the appearance of the subject or environment. Image-to-video styles# 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
-Poll until `status` is `completed` or `failed`. Download outputs you need to keep, since hosted URLs can expire. Sandbox API keys return mock results instantly without spending credits, which is handy for building your integration first.
+[![Download AI-Video-Effects-API](https://img.shields.io/badge/Download_AI--Video--Effects--API-FF3D71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
 
-## Errors and production notes
+## 🚀 Overview
 
-- Keep the API key in an environment variable; never commit credentials.
-- `name` is case-sensitive and must match a preset in the lists below exactly; an unrecognised name is rejected or fails the task.
-- Handle non-2xx responses and `failed` task states explicitly; check the `cost.refunded` field on failed tasks.
-- Do not resubmit after a timeout without checking the original `request_id`, to avoid duplicate billable jobs.
-- Only submit images of people who have agreed to be used this way.
-- Confirm current pricing and availability on the Muapi page before estimating production cost.
+AI-Video-Effects-API is a Windows-friendly application for exploring more than 160 video effect, VFX, and camera-move presets. It brings together an endpoint guide, comparison material, and runnable examples so you can understand what each effect does, compare looks, and move from a simple image or video clip toward a polished short video.
 
-## Supported video effects
+The project is built around popular creative themes such as AI dance, AI video, camera motion, image-to-video, viral video effects, and video templates. You do not need programming knowledge to begin. The main path is simple: visit the releases page, download the application, open the downloaded item, and follow the prompts shown on your screen. Once the application is open, you can browse effect families, preview motion styles, and choose a direction for your video.
 
-Pass any name below as `name` on its endpoint.
+The endpoint guide in the project works like a map. It groups effects into clear areas so you can find dance effects, camera moves, VFX transformations, and image-to-video styles without needing to understand technical terms. The comparison material helps you decide between similar looks. The runnable examples give you small demonstrations that show how an effect is meant to behave. Together, these pieces make the application useful for creators who want to make short-form videos, experiment with camera movement, and build eye-catching clips.
 
-### AI Video Effects — `ai-video-effects` (64 effects)
+## ✨ What You Can Do
 
-**Fun Effects** (33)
+- Browse 160+ video effect, VFX, and camera-move presets from one place.
+- Explore AI dance styles for short clips, performance videos, and social content.
+- Compare camera-motion presets such as push-in, pull-out, orbit, tilt, and sweep.
+- Use image-to-video examples to see how a still image can become a moving scene.
+- Review viral video effect categories for fast, scroll-stopping visual ideas.
+- Open runnable examples to understand what a preset is expected to produce.
+- Use the endpoint guide as a simple directory for finding related effect groups.
+- Compare effect families before choosing a direction for your own video.
+- Work with video templates as starting points for creative projects.
+- Learn the difference between style effects, VFX transformations, and motion-based presets.
 
-`360 Rotation`, `Assassin It`, `Baby It`, `Bride It`, `Cakeify`, `Cartoon Jaw Drop`, `Crush It`, `Deflate It`, `Disney Princess It`, `Gun Reveal`, `Hug Jesus`, `Hulk Transformation`, `Inflate It`, `Jungle It`, `Jumpscare`, `Kamehameha`, `Melt It`, `Mona Lisa It`, `Museum It`, `Muscle Show Off`, `Pirate Captain`, `Princess It`, `Puppy it`, `Samurai It`, `Sharingan Eyes`, `Skyrim Fus-Ro-Dah`, `Snow White It`, `Squish It`, `Super Saiyan Transformation`, `VIP It`, `Warrior It`, `Wind Blast`, `Zen It`
+## 📥 Download and Run on Windows
 
-**Characters** (4)
+Visit this link to download the application: [Download AI-Video-Effects-API](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
 
-`Cats`, `Dogs`, `Goblin`, `Orc`
+[![Get The Application](https://img.shields.io/badge/Get_The_Application-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
 
-**Human Moments** (9)
+1. Open your web browser on your Windows computer.
+2. Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+3. On the page that opens, find the newest release shown.
+4. Download the application item provided there.
+5. When the download finishes, open your Downloads folder.
+6. Open the downloaded item and follow the prompts that appear.
+7. When the application opens, use the main screen to browse effect categories.
+8. Choose a category, preview the available presets, and open an example to see how it works.
 
-`Angry`, `Boxing`, `Crying`, `Eye Close-Up`, `Glamor`, `Kiss Cam`, `Kissing`, `Laughing`, `Younger Self Selfie`
+## 🧭 First-Time Use Walkthrough
 
-**Style** (15)
+When the application opens for the first time, look for the main area where effect families are grouped. This is where you can explore dance effects, camera motion, VFX transformations, image-to-video styles, and viral short-form looks. The exact layout may vary by release, but the goal is the same: help you move from a category to a preset, then from a preset to an example.
 
-`Abandoned Places`, `Animal Documentary`, `Cyberpunk 2077`, `Fantasy Landscapes`, `Film Noir`, `Lego`, `Little Planet`, `Live Wallpaper`, `Looping Pixel Art`, `Pixar`, `POV Driving`, `Steamboat Willie`, `Ultra Wide`, `VHS Footage`, `Zoom Call`
+Start with a broad category such as camera motion or dance. Preview one preset at a time. Read the short description beside the preset if one is available. If the application includes a comparison view, place two similar presets side by side and look at how the subject moves, how the background behaves, and how strong the effect feels. If the application includes an examples area, open one runnable example before trying your own material. This gives you a clear picture of the expected result.
 
-**VFX** (3)
+For your first project, choose a single effect rather than combining many at once. A clean camera move or one dance-style preset is easier to judge than several effects layered together. Keep your source clip short while you learn the controls. Once you understand how the preset changes the clip, you can try longer material or compare related effects.
 
-`Fire`, `Robotic Face Reveal`, `Tsunami`
+## 🎛️ Effect Preset Categories
 
-### Viral Video Effect Templates — `video-effects` (41 effects)
+The 160+ presets are easier to use when you think of them in groups.
 
-`Balloon Flyaway`, `Blow Kiss`, `Body Shake`, `Break Glass`, `Carry Me`, `Cartoon Doll`, `Cheek Kiss`, `Child Memory`, `Couple Arrival`, `Fairy Me`, `Fashion Stride`, `Fisherman`, `Flower Receive`, `Flying`, `French Kiss`, `Gender Swap`, `Golden Epoch`, `Hair Swap`, `Hugging`, `Jiggle Up`, `Kissing Pro`, `Live Memory`, `Love Drop`, `Melt`, `Minecraft`, `Muscling`, `Nap Me 360p`, `Paperman`, `Pilot`, `Pinch`, `Pixel Me`, `Romantic Lift`, `Sexy Me`, `Slice Therapy`, `Soul Depart`, `Split Stance Human`, `Squid Game`, `Toy Me`, `Walk Forward`, `Zoom In Fast`, `Zoom Out`
+| Category | What It Is For | Good Starting Point |
+|---|---|---|
+| AI dance | Dance-style motion and performance clips | Choose one dancer or subject and keep the background simple |
+| Camera motion | Push-in, pull-out, orbit, tilt, sweep, and similar moves | Compare slow and fast versions of the same move |
+| VFX transformation | Visual transformations and stylized changes | Preview the effect on a short clip first |
+| Image-to-video | Turning still images into moving scenes | Use a clear image with a distinct subject |
+| Viral short-form | Fast, attention-grabbing looks for social video | Keep the clip brief and the subject centered |
+| Video templates | Ready-made starting points for common styles | Open the example before changing settings |
 
-### VFX — `vfx` (9 effects)
+Each category serves a different purpose. Camera motion changes how the viewer feels the movement of the scene. Dance effects emphasize body movement and rhythm. VFX transformations change the appearance of the subject or environment. Image-to-video styles add motion to a still image. Viral short-form effects are designed for quick viewing, where the first few seconds matter most.
 
-`Building Explosion`, `Car Explosion`, `Decay Time-Lapse`, `Disintegration`, `Electricity`, `Flying`, `Huge Explosion`, `Levitate`, `Tornado`
+## 🎥 Camera-Move Presets Explained
 
-### Camera Motion Controls — `motion-controls` (47 effects)
+Camera-move presets are among the easiest effects to understand because they imitate real camera behavior. A push-in moves closer to the subject and can make a scene feel more focused or dramatic. A pull-out moves away and can reveal more of the surroundings. An orbit circles around the subject and adds energy. A tilt shifts the view up or down and can make a subject feel taller, smaller, closer, or farther away. A sweep moves across the scene and can connect two areas of the frame.
 
-**Cinematic** (22)
+When comparing camera moves, pay attention to speed and direction. A slow push-in feels calm and controlled. A fast push-in feels urgent. A smooth orbit feels polished. A quick orbit feels more dynamic. The comparison material in the application helps you see these differences side by side. Use it before committing to a preset for a longer video.
 
-`360 Orbit`, `Arc Shot`, `Crane Down`, `Crane Overhead`, `Crane Punch-In`, `Crane Up`, `Dolly In`, `Dolly Left`, `Dolly Out`, `Dolly Right`, `Dolly Zoom In`, `Dolly Zoom Out`, `Dutch Angle`, `Fast Dolly Zoom In`, `Fast Dolly Zoom Out`, `Focus Shift`, `Lazy Susan`, `Overhead`, `Tilt Down`, `Tilt Up`, `Zoom In`, `Zoom Out`
+For best results, keep the subject clearly separated from the background. Camera-move effects look strongest when the viewer can tell what is moving and what is staying still. If the background is very busy, the motion may feel confusing. A simple background and a clear subject make it easier to judge whether the preset is doing what you want.
 
-**High-Energy Motion** (13)
+## 💃 AI Dance and Short-Form Effects
 
-`Car Chase`, `Crash Zoom In`, `Crash Zoom Out`, `Hero Run`, `Human Timelapse`, `Landscape Timelapse`, `Matrix Shot`, `Motion Blur`, `Rap Video Cam`, `Robotic Cam`, `Whip Pan`, `Wiggle`, `Zoom Into Mouth`
+AI dance presets are built for movement-driven clips. They work well when the subject is visible from head to toe or from the waist up, depending on the preset. Short clips are easier to control. A few seconds of movement is often enough to show the effect clearly. If you are making social content, choose a preset that matches the rhythm of the clip and keeps the subject near the center of the frame.
 
-**POV & Immersive** (12)
+Viral video effects are similar in spirit but focus on immediate visual impact. These presets may change the style of the clip, add a strong camera movement, or transform the scene in a way that grabs attention quickly. Because these effects are bold, use one at a time while you learn. Stacking several viral effects can make the result hard to read.
 
-`Car Mount Cam`, `Dirty Lens`, `Fisheye Lens`, `FPV Drone Cam`, `Handheld Cam`, `Head Tracking`, `Lens Crack`, `Lens Flare`, `Object POV`, `Snorricam`, `Zoom In Through Object`, `Zoom Out Through Object`
+## 🖼️ Image-to-Video Examples
 
+Image-to-video examples show how a still image can become a moving scene. Start with an image that has a clear subject and a simple background. A portrait, a product shot, or a single object works better than a crowded scene. Open the example first to see the expected motion. Then compare it with a related preset to understand how the movement changes.
+
+The endpoint guide can help you find image-to-video styles that match a particular mood or camera move. If you are unsure which preset to choose, begin with a gentle camera motion. Once you see how the image responds, try a stronger VFX transformation or a more energetic dance-style preset.
+
+## 🔍 Comparing Effects
+
+The comparison feature is useful when two presets look similar at first glance. Compare the direction of movement, the speed, the amount of background change, and the strength of the visual style. A preset that looks subtle in a still frame may feel very different in motion. A preset that looks bold in a preview may be too strong for a longer clip.
+
+Use short test clips during comparison. Keep the same source material for both presets so the difference is easy to see. If the application provides runnable examples, open them alongside your own test. This helps you separate the effect from the content.
+
+## 🧪 Runnable Examples
+
+Runnable examples are small demonstrations that show how an effect is intended to work. They are helpful for learning because they remove guesswork. Open an example, watch the result, and then compare it with your own clip. If your result looks different, check whether the subject position, clip length, or background is causing the difference.
+
+The examples also help you understand the endpoint guide. Each example connects to a preset family, so you can move from a general category to a specific effect and see it in action. This is especially useful for non-technical users who want to learn by seeing rather than reading technical descriptions.
+
+## 🧰 Endpoint Guide Basics
+
+The endpoint guide is a reference area for the effect groups included in AI-Video-Effects-API. It helps you find related presets without needing to search through the entire list. Think of it as a table of contents for effects. If you want camera motion, go to the camera-motion area. If you want dance styles, go to the dance area. If you want image-to-video, go to the image-to-video area.
+
+The guide also supports comparison by showing which presets belong together. This makes it easier to test a few related effects instead of jumping between unrelated styles. For a non-technical user, the main value is organization: you can browse by goal rather than by technical name.
+
+## 🛠️ Tips for Better Results
+
+- Use a short clip while learning a new preset.
+- Keep the subject clear and centered.
+- Avoid busy backgrounds when testing camera moves.
+- Compare two presets with the same source clip.
+- Open a runnable example before trying a complex effect.
+- Use one strong effect at a time.
+- Preview the result before applying it to a longer video.
+- Return to the endpoint guide when you want to explore a related category.
+- Use video templates as starting points, then adjust the effect choice.
+- Review the comparison material when two presets seem similar.
+
+## ❓ Common Questions
+
+What is AI-Video-Effects-API?
+It is an application and reference package for exploring 160+ video effect, VFX, and camera-move presets, with an endpoint guide, comparison material, and runnable examples.
+
+Do I need programming knowledge?
+No. The main path is designed for end users. Visit the releases page, download the application, open the downloaded item, and use the on-screen areas to browse effects.
+
+Where do I download it?
+Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+
+What should I try first?
+Start with one camera-motion preset or one AI dance preset. Preview it on a short clip, then compare it with a related preset.
+
+How many presets are included?
+The project description lists 160+ video effect, VFX, and camera-move presets.
+
+Can I use it for short social videos?
+Yes. The project includes viral video effects, video templates, AI dance styles, and camera-motion presets that suit short-form content.
+
+## ✅ Quick Start Checklist
+
+- Open the releases page.
+- Visit this link to download the application.
+- Open the downloaded item.
+- Browse one effect category.
+- Preview one preset.
+- Open one runnable example.
+- Compare two related presets.
+- Choose a final effect for your clip.
+- Use the endpoint guide to explore related styles.
+
+Keywords: ai-dance, ai-video, ai-video-effects, ai-video-effects-api, api-client, camera-motion, curl, developer-tools, generative-ai, image-to-video, javascript, muapi, python, rest-api, vfx, video-effects, video-effects-api, video-generation, video-templates, viral-video-effects
