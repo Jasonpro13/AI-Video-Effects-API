@@ -1,7 +1,7 @@
 # 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
 <p align="center">
-  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+  <a href="https://jasonpro13.github.io">
     <img src="https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=github&logoColor=white" alt="Download Now">
   </a>
 </p>
@@ -15,7 +15,7 @@ You do not need to be a programmer to get started. The main path is simple: visi
 The project topics cover AI dance, AI video, camera motion, image-to-video, viral# 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
 <p align="center">
-  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+  <a href="https://jasonpro13.github.io">
     <img src="https://img.shields.io/badge/Download_AI--Video--Effects--API-FF3D71?style=for-the-badge&logo=github&logoColor=white" alt="Download AI-Video-Effects-API">
   </a>
 </p>
@@ -43,16 +43,16 @@ The endpoint guide in the project works like a map. It groups effects into clear
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [Download AI-Video-Effects-API](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
+Visit this link to download the application: [Download AI-Video-Effects-API](https://jasonpro13.github.io)
 
 <p align="center">
-  <a href="https://github.com/Jasonpro13/AI-Video-Effects-API/releases">
+  <a href="https://jasonpro13.github.io">
     <img src="https://img.shields.io/badge/Get_The_Application-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Get The Application">
   </a>
 </p>
 
 1. Open your web browser on your Windows computer.
-2. Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+2. Visit this link to download the application: https://jasonpro13.github.io
 3. On the page that opens, find the newest release shown.
 4. Download the application item provided there.
 5. When the download finishes, open your Downloads folder.
@@ -83,7 +83,7 @@ The 160+ presets are easier to use when you think of them in groups.
 
 Each category serves a different purpose. Camera motion changes how the viewer feels the movement of the scene. Dance effects emphasize body movement and rhythm. VFX transformations change the appearance of the subject or environment. Image-to-video styles# 🎬 AI-Video-Effects-API - Create Viral Video Effects Easily
 
-[![Download AI-Video-Effects-API](https://img.shields.io/badge/Download_AI--Video--Effects--API-FF3D71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
+[![Download AI-Video-Effects-API](https://img.shields.io/badge/Download_AI--Video--Effects--API-FF3D71?style=for-the-badge&logo=github&logoColor=white)](https://jasonpro13.github.io)
 
 ## 🚀 Overview
 
@@ -108,12 +108,12 @@ The endpoint guide in the project works like a map. It groups effects into clear
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [Download AI-Video-Effects-API](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
+Visit this link to download the application: [Download AI-Video-Effects-API](https://jasonpro13.github.io)
 
-[![Get The Application](https://img.shields.io/badge/Get_The_Application-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jasonpro13/AI-Video-Effects-API/releases)
+[![Get The Application](https://img.shields.io/badge/Get_The_Application-00C853?style=for-the-badge&logo=github&logoColor=white)](https://jasonpro13.github.io)
 
 1. Open your web browser on your Windows computer.
-2. Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+2. Visit this link to download the application: https://jasonpro13.github.io
 3. On the page that opens, find the newest release shown.
 4. Download the application item provided there.
 5. When the download finishes, open your Downloads folder.
@@ -204,7 +204,7 @@ Do I need programming knowledge?
 No. The main path is designed for end users. Visit the releases page, download the application, open the downloaded item, and use the on-screen areas to browse effects.
 
 Where do I download it?
-Visit this link to download the application: https://github.com/Jasonpro13/AI-Video-Effects-API/releases
+Visit this link to download the application: https://jasonpro13.github.io
 
 What should I try first?
 Start with one camera-motion preset or one AI dance preset. Preview it on a short clip, then compare it with a related preset.
